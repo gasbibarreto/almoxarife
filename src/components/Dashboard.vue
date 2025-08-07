@@ -9,9 +9,9 @@ export default {
 }
 </script>
 <template>
-    <div class="container">
-        <Sidebar></Sidebar>
-        <main class="main-content">
+  <div class="container">
+    <Sidebar></Sidebar>
+    <main class="main-content">
       <h2>Dashboard</h2>
       <div class="dashboard-cards">
         <div class="card">
@@ -49,52 +49,52 @@ export default {
 
 <style scoped>
 .container {
-    display: flex;
-    min-height: 100vh;
+  display: flex;
+  min-height: 100vh;
 }
 
 .main-content {
-    flex: 1;
-    padding: 2rem;
-    background-color: #f5f7fa;
+  flex: 1;
+  padding: 2rem;
+  background-color: #f5f7fa;
 }
 
 .dashboard-cards {
-    display: flex;
-    gap: 1.5rem;
+  display: flex;
+  gap: 1.5rem;
 }
 
 .card {
-    background: white;
-    padding: 1.5rem;
-    border-radius: 8px;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 
 .card h3 {
-    font-size: 2rem;
-    color: #1e88e5;
-    margin-top: 0.5rem;
+  font-size: 2rem;
+  color: #1e88e5;
+  margin-top: 0.5rem;
 }
 
 .table {
-    width: 100%;
-    border-collapse: collapse;
-    background: white;
-    border-radius: 8px;
-    overflow: hidden;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 
 .table th,
 .table td {
-    padding: 1rem;
-    text-align: left;
-    border-bottom: 1px solid #eee;
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid #eee;
 }
 
 .table th {
-    background-color: #f8f9fa;
-    font-weight: 600;
+  background-color: #f8f9fa;
+  font-weight: 600;
 }
 </style>
